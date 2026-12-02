@@ -25,16 +25,16 @@ Commit message:
 ## Iteration 2
 
 What changed:
--
+- I asked for the largest integer in an array, so the code changed from adding every value to comparing values and keeping the biggest one, starting with the first element.
 
 What improved:
--
+- testBasicArray and testNegativeNumbers now pass, so 3 of 4 tests passed, up from 1.
 
 What still failed and why:
--
+- testEmptyArray failed with an ArrayIndexOutOfBoundsException, because the code reads values[0] and an empty array has no first element.
 
 Commit message:
--
+- Iteration 2: largest value implementation
 
 ---
 
