@@ -41,16 +41,16 @@ Commit message:
 ## Iteration 3
 
 Final behavior:
--
+- findResult returns the largest integer in the array and returns Integer.MIN_VALUE when the array is empty.
 
 What was fixed:
--
+- I added a check at the start of the method that returns Integer.MIN_VALUE if values.length is 0, which stops the code from reading a missing first element.
 
 What you learned:
--
+- A clear prompt matters, and a method can look correct but still fail on edge cases such as empty arrays and negative numbers. Tests found the problem that the AI code missed.
 
 Commit message:
--
+- Iteration 3: final version passing all tests
 
 ---
 
