@@ -57,5 +57,8 @@ Commit message:
 ## Final Reflection
 
 - How did AI responses change across prompts?
+  - The first prompt only gave a method name, so the AI guessed and produced the wrong behavior. The second prompt described the goal, and the code mostly worked. The third prompt named the exact edge case, and the code passed every test. More specific prompts gave more accurate code.
 - How did testing affect your changes?
+  - Each failing test told me what to ask the AI next. The sum results showed the purpose was wrong, and the empty-array exception showed the missing edge case. Without the tests I might have trusted code that crashed on empty input.
 - What did version control help you understand?
+- Each commit saved one step, so I could see how the code improved from 1 passing test to 4 and compare each version with the one before it.
